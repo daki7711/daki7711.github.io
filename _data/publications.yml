@@ -2,10 +2,6 @@
 # The source fields record the evidence and are not displayed on the page.
 - name: Education Technology
   entries:
-    - title: "Can You Collaborate with AI? An Exploration into CSCL Theoretical Underpinnings of Collaborative Learning with AI"
-      authors: Katherine Moore, Emma Anderson, Sarah Gillet, David Y.J. Kim, Grace Lin, Evan W. Patton, Isabella Pu, Prerna Ravi, Kantwon Rogers, Daniel Wendel, Hal Abelson, Cynthia Breazeal, and Eric Klopfer
-      status: Preprint
-
     - title: "MIT FutureMakers: An Innovative Approach to Online AI Education"
       authors: David Y.J. Kim, Aikaterini Bagiati, Taniya Mishra, Sharifa Alghowinem, Matthew Taylor, Tasneem Burghleh, Jeff Freilich, Selim Tezel, Robert Parks, and Cynthia Breazeal
       year: 2026
@@ -50,11 +46,14 @@
       year: 2020
       venue: "Proceedings of the Second Workshop on Intelligent Textbooks (iTextbooks '20), CEUR Workshop Proceedings, Vol. 2674, pp. 67-79"
       pdf: /files/2020_AIED_Conference_Paper.pdf
-      award: Publication Recognition Award from CU Boulder Computer Science Department
       source: https://ceur-ws.org/Vol-2674/
 
 - name: Human Computer Interaction
   entries:
+    - title: "Can You Collaborate with AI? An Exploration into CSCL Theoretical Underpinnings of Collaborative Learning with AI"
+      authors: Katherine Moore, Emma Anderson, Sarah Gillet, David Y.J. Kim, Grace Lin, Evan W. Patton, Isabella Pu, Prerna Ravi, Kantwon Rogers, Daniel Wendel, Hal Abelson, Cynthia Breazeal, and Eric Klopfer
+      status: Preprint
+
     - title: "Aptly: Making Mobile Apps from Natural Language"
       authors: Evan W. Patton, David Y.J. Kim, Ashley M. Granquist, Robin Liu, Arianna Scott, Jennet Zamanova, and Harold Abelson
       year: 2025
