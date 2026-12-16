@@ -9,13 +9,9 @@ redirect_from:
 ---
 
 ## My Academic Goal and Research
-Generally, my interest lies on educational technology. I am interested in improving the next generation of education using state-of-the-art technologies. Specifically, I have two lines of research that I pursue.
+Generally, my interest lies on programming and educational technology.
 
-One line of research is building new tools to democratizing computing — making information technology a tool for everyone, from children in school to leaders in government. Currently I am working with [App Inventor](https://appinventor.mit.edu/) at [MIT Computer Science and Artificial Intelligence Laboratory](https://www.csail.mit.edu/) with the supervision of [Prof. Hal Abelson](https://www.csail.mit.edu/person/hal-abelson). App Inventor stems from the idea that anyone should be able to take powerful computational tools and create meaningful, original mobile applications for smartphones and tablets that have impact on the world and in their daily lives.
-
-Currently, I'm developing a [no-code platform](https://youtu.be/dT1i1MEr2Sg) that allows individuals to easily create mobile applications using natural language descriptions without the need for coding skills. This type of platform would greatly simplify the process of app development and make it accessible to a wider range of people, democratizing access to mobile technology. More specific statement can be found [here](https://daki7711.github.io/files/essay.pdf).
-
-Another research goal is to create a solid framework that uses Machine Learning (ML) and Deep Learning (DL) to infer explanatory variables of human behavior from real-world data, then further apply them to support or refute hypotheses regarding student learning. There are various and thorough studies on this topic that have yet to be conducted. More specific statement can be found [here](https://daki7711.github.io/files/Statement_of_Purpose.pdf).
+Previously, I have worked with the [MIT App Inventor](https://appinventor.mit.edu/) team under [Professor Hal Abelson](https://www.csail.mit.edu/person/hal-abelson)’s supervision. App Inventor empowers users to create mobile applications by assembling visual programming blocks, offering a more accessible alternative to traditional text-based programming. Our goal has been to empower kids to become creators of technology and use it to transform not only their lives but also their communities.
 
  During my Masters Degree I have been working with my advisor [Michael C. Mozer](https://www.cs.colorado.edu/~mozer/index.php) as a Research Assitance for a couple of years. The overall research project focus on developing intelligent textbooks which infer student understanding based on students' interactions with the textbooks. Given a model of the student's knowledge state, we then hope to customize material for further study and review.
  

@@ -1,0 +1,118 @@
+# DOI links were checked against publisher, repository, or registration records.
+# The source fields record the evidence and are not displayed on the page.
+- name: Human Computer Interaction (Programming Education)
+  entries:
+    - title: "Aptly: Making Mobile Apps from Natural Language"
+      authors: Evan W. Patton, David Y.J. Kim, Ashley M. Granquist, Robin Liu, Arianna Scott, Jennet Zamanova, and Harold Abelson
+      year: 2025
+      venue: "Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA '25)"
+      doi: 10.1145/3706599.3720081
+      source: https://arxiv.org/abs/2405.00229
+
+    - title: "App Planner: Utilizing Generative AI in K-12 Mobile App Development Education"
+      authors: David Y.J. Kim, Prerna Ravi, Randi Williams, and Daeun Yoo
+      year: 2024
+      venue: "Proceedings of the 23rd Annual ACM Interaction Design and Children Conference (IDC '24)"
+      doi: 10.1145/3628516.3659392
+      url: https://arxiv.org/abs/2401.15182
+      source: https://arxiv.org/abs/2401.15182
+
+    - title: "Digital Art Therapy with Gen AI: Mind Palette"
+      authors: Daeun Yoo, David Y.J. Kim, and Elisandra Lopes
+      year: 2023
+      venue: "2023 11th International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)"
+      doi: 10.1109/ACIIW59127.2023.10388174
+      pdf: /files/yoo2023digital.pdf
+      source: https://api.crossref.org/works/10.1109/ACIIW59127.2023.10388174
+
+    - title: Assessing Affective Engagement with Narratives of Invisible Disability
+      authors: Daniel T. Kessler, David Y.J. Kim, Grace S. Ahn, Neska Elhaouij, and Rosalind Picard
+      year: 2023
+      venue: "2023 11th International Conference on Affective Computing and Intelligent Interaction (ACII)"
+      doi: 10.1109/ACII59096.2023.10388159
+      pdf: /files/kessler2023assessing.pdf
+      source: https://www.ccc.mit.edu/project/assessing-affective-engagement-with-narratives-of-invisible-disability/
+
+    - title: AI-Augmented Feature to Edit and Design Mobile Applications
+      authors: Ashley M. Granquist, David Y.J. Kim, and Evan W. Patton
+      year: 2023
+      venue: "Proceedings of the 25th International Conference on Mobile Human-Computer Interaction (MobileHCI '23 Companion)"
+      doi: 10.1145/3565066.3608248
+      pdf: /files/granquist2023aiaugmented.pdf
+      source: https://dspace.mit.edu/entities/publication/c1516bee-f0db-421e-9527-edb262b48553
+
+    - title: "Speak Your Mind: Introducing Aptly, the Software Platform That Turns Ideas into Working Apps"
+      authors: David Y.J. Kim, Ashley M. Granquist, Evan W. Patton, Mark Friedman, and Harold Abelson
+      year: 2022
+      venue: "Proceedings of the 15th Annual International Conference of Education, Research and Innovation (ICERI '22), pp. 1653-1660"
+      doi: 10.21125/iceri.2022.0432
+      pdf: /files/ICERIpaper2022.pdf
+      source: https://library.iated.org/view/KIM2022SPE
+
+- name: Education Technology
+  entries:
+    - title: "Can You Collaborate with AI? An Exploration into CSCL Theoretical Underpinnings of Collaborative Learning with AI"
+      authors: Katherine Moore, Emma Anderson, Sarah Gillet, David Y.J. Kim, Grace Lin, Evan W. Patton, Isabella Pu, Prerna Ravi, Kantwon Rogers, Daniel Wendel, Hal Abelson, Cynthia Breazeal, and Eric Klopfer
+      status: Preprint
+
+    - title: "MIT FutureMakers: An Innovative Approach to Online AI Education"
+      authors: David Y.J. Kim, Aikaterini Bagiati, Taniya Mishra, Sharifa Alghowinem, Matthew Taylor, Tasneem Burghleh, Jeff Freilich, Selim Tezel, Robert Parks, and Cynthia Breazeal
+      year: 2026
+      venue: "IEEE Frontiers in Education Conference (FIE '26)"
+      doi: 10.1109/FIE68827.2026.11806965
+      source: https://api.crossref.org/works/10.1109/FIE68827.2026.11806965
+
+    - title: Advancing Mobile App Development and Generative AI Education through MIT App Inventor
+      authors: David Y.J. Kim, Anqi Zhou, Yasuhiro Sudo, and Kosuke Takano
+      year: 2024
+      venue: "International Conference on Computational Thinking and STEM Education (CTE-STEM '24)"
+      # This DOI identifies the EdArXiv preprint rather than the proceedings.
+      doi: 10.35542/osf.io/k95js
+      doi_label: Preprint DOI
+      source: https://api.crossref.org/works/10.35542/osf.io/k95js
+
+    - title: Empowering Learners with a Low-Barrier Mobile Data Science Toolkit
+      authors: Hanya Elhashemy, Robert Parks, David Y.J. Kim, Evan W. Patton, and Harold Abelson
+      year: 2024
+      venue: Proceedings of FabLearn / Constructionism 2023
+      doi: 10.57862/jfps-mb68
+      pdf: /files/parks2023empowering.pdf
+      source: https://dspace.mit.edu/entities/publication/1dc96cd9-675a-4443-b658-45f5cb06488f
+
+    - title: Learning and Using Image Classifiers by Creating Real Mobile Applications
+      authors: Anqi Zhou, David Y.J. Kim, and Harold Abelson
+      year: 2023
+      venue: "Proceedings of the 17th International Technology, Education and Development Conference (INTED '23), pp. 3834-3841"
+      doi: 10.21125/inted.2023.1023
+      pdf: /files/zhou2023learning.pdf
+      source: https://library.iated.org/view/ZHOU2023LEA
+
+    - title: Using Semantics of Textbook Highlights to Predict Student Comprehension and Knowledge Retention
+      authors: David Y.J. Kim, Tyler R. Scott, Debshila Basu Mallick, and Michael C. Mozer
+      year: 2021
+      venue: "Proceedings of the Third Workshop on Intelligent Textbooks (iTextbooks '21), CEUR Workshop Proceedings, Vol. 2895, pp. 108-120"
+      pdf: /files/2021_AIED_Conference_Paper.pdf
+      source: https://ceur-ws.org/Vol-2895/
+
+    - title: "Inferring Student Comprehension from Highlighting Patterns in Digital Textbooks: An Exploration in an Authentic Learning Platform"
+      authors: David Y.J. Kim, Adam Winchell, Andrew E. Waters, Phillip J. Grimaldi, Richard Baraniuk, and Michael C. Mozer
+      year: 2020
+      venue: "Proceedings of the Second Workshop on Intelligent Textbooks (iTextbooks '20), CEUR Workshop Proceedings, Vol. 2674, pp. 67-79"
+      pdf: /files/2020_AIED_Conference_Paper.pdf
+      award: Publication Recognition Award from CU Boulder Computer Science Department
+      source: https://ceur-ws.org/Vol-2674/
+
+- name: Human Robot Interaction
+  entries:
+    - title: "Drawing Strangers Together: Shaping Human-Human Interaction with a Swarm of Drawing Robots"
+      authors: Sarah Gillet, Kantwon Rogers, Jad Bendarkawi, Maya Rajan, Parker Malachowsky, David Y.J. Kim, Maryam Azmandian, and Cynthia Breazeal
+      status: Preprint
+
+    - title: "Robots That Say No: Young Children's Agency, Trust, and Ethical Imagination in AI Play"
+      authors: Kantwon Rogers, Isabella Pu, Caleb Blumofe, David Y.J. Kim, Maya Rajan, and Cynthia Breazeal
+      status: Preprint
+
+    - title: "Beyond Obedience: Co-Designing Social Friction in Robots with Children to Mitigate Overtrust"
+      authors: Kantwon Rogers, Isabella Pu, Caleb Blumofe, Aikaterini Bagiati, Demetra Evangelou, David Y.J. Kim, Maya Rajan, and Cynthia Breazeal
+      year: 2026
+      venue: Workshop on Towards Ethical Deception in HRI at IEEE RO-MAN 2026
