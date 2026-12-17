@@ -1,0 +1,49 @@
+/* Project descriptions, presentation links, and responsive portfolio media. */
+.portfolio-project {
+  margin-top: 2em;
+
+  & + & {
+    margin-top: 3em;
+    padding-top: 1em;
+    border-top: 1px solid $border-color;
+  }
+}
+
+.portfolio-project__figure {
+  display: block;
+  width: 80%;
+  margin: 1.5em auto;
+
+  > a {
+    width: 100%;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  figcaption {
+    margin-top: 0.6em;
+  }
+}
+
+.portfolio-project__video {
+  position: relative;
+  height: 0;
+  padding-bottom: 56.25%;
+  overflow: hidden;
+  border-radius: $border-radius;
+
+  iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border: 0;
+  }
+}
