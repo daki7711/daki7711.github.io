@@ -47,3 +47,29 @@
     border: 0;
   }
 }
+
+.portfolio-project__media-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4%;
+  align-items: center;
+  margin: 1.5em auto;
+
+  > .portfolio-project__figure {
+    width: 100%;
+    margin: 0;
+  }
+
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: $border-radius;
+  }
+
+  @media (max-width: 600px) {
+    width: 80%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5em;
+  }
+}

@@ -47,18 +47,35 @@ author_profile: true
 
 <section class="portfolio-project" aria-labelledby="doodlebot-title">
   <h2 id="doodlebot-title">Doodlebot</h2>
-  <p class="portfolio-project__description">Doodlebot is an educational robot that introduces computational thinking and AI through block-based programming. Students can program it to draw, move, and recognize objects while interacting with it as a social learning companion.</p>
+  <p class="portfolio-project__description">Doodlebot is an educational robot that introduces computational thinking and AI through block-based programming, inspired by Seymour Papert’s Turtle robot and Logo programming. Students can program it to draw, move, and recognize objects while interacting with it as a social learning companion. In the video, kids think about how to draw a square and a triangle, then recognize that together they look like a house. Just like the example in <a href="https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf#page=71">Seymour Papert’s <em>Mindstorms</em></a>!</p>
   <p class="portfolio-project__links"><a href="{{ base_path }}/files/portfolio-doodlebot.pdf">View presentation (PDF)</a></p>
 
-  <figure class="portfolio-project__figure">
-    <a href="{{ base_path }}/images/portfolio/doodlebot.jpg">
-      <img
-        src="{{ base_path }}/images/portfolio/doodlebot.jpg"
-        alt="Doodlebot wearing a blue beret on a tabletop covered in drawings."
-        width="1600"
-        height="1067"
-        loading="lazy"
-        decoding="async">
-    </a>
-  </figure>
+  <div class="portfolio-project__media-pair">
+    <figure class="portfolio-project__figure">
+      <a href="{{ base_path }}/images/portfolio/doodlebot.jpg">
+        <img
+          src="{{ base_path }}/images/portfolio/doodlebot.jpg"
+          alt="Doodlebot wearing a blue beret on a tabletop covered in drawings."
+          width="1600"
+          height="1067"
+          loading="lazy"
+          decoding="async">
+      </a>
+    </figure>
+
+    <figure class="portfolio-project__figure">
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        width="1280"
+        height="720"
+        poster="{{ base_path }}/images/portfolio/doodlebot-kids-drawing.jpg"
+        aria-label="Children exploring how a square and a triangle form a house with Doodlebot">
+        <source src="{{ base_path }}/files/doodlebot-kids-drawing.mp4" type="video/mp4">
+        <a href="{{ base_path }}/files/doodlebot-kids-drawing.mp4">Watch the Doodlebot drawing video (MP4)</a>.
+      </video>
+      <figcaption>Drawing a square and a triangle. <a href="{{ base_path }}/files/doodlebot-kids-drawing.mp4">Open video (MP4)</a>.</figcaption>
+    </figure>
+  </div>
 </section>
